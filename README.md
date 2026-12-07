@@ -169,13 +169,24 @@ Projet réalisé en équipe de trois :
 
 Encadrante : Mme EL AKEL Bouchra.
 
-<!-- ### Ma contribution
-
-À compléter avec ta part du travail, puis retirer ce commentaire. Exemple :
-- Conception des maquettes Figma de ...
-- Développement de l'espace ... (React)
-- Création de l'API ... (Laravel)
--->
+### Ma contribution
+ 
+Les tâches ont été réparties entre les trois membres de l'équipe sur **Jira** (deux projets : *ISMONTIC Front-End* et *PFE Back-End*, organisés en sprints). Mes réalisations :
+ 
+**Front-end (React)**
+- Conception de l'architecture de navigation : sitemap global et diagramme de flux
+- Création de la charte graphique de l'ISMONTIC (logo, couleurs, typographie)
+- Développement des pages **Filières** et **Staff** de l'espace visiteur (grilles et cartes)
+- Développement des pages **Documents** et **E-learning** de l'espace stagiaire (listes et téléchargements)
+- Mise en place de l'architecture des données *mock* pour développer l'interface avant l'API
+ 
+**Back-end (Laravel)**
+- Création des **seeders** (utilisateurs et profils, données pédagogiques, contenu CMS) pour disposer de données de test
+- Génération des squelettes des contrôleurs de l'API
+ 
+**Qualité et livraison**
+- Tests croisés de l'espace Formateur
+- Préparation de la présentation et de la démonstration pour la soutenance
 
 ## Perspectives d'évolution
 
