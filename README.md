@@ -88,7 +88,7 @@ L'ISMONTIC gérait de façon traditionnelle ses notes, absences, documents et de
 
 ### 🌐 Espace Visiteur
 - Présentation de l'établissement, de ses valeurs et de ses objectifs
-- Catalogue des filières (Développement Digital, Infrastructure, Infographie, Intelligence Artificielle)
+- Catalogue des filières 
 - Présentation du staff, actualités, horaires et coordonnées
 - Localisation avec carte interactive (Google Maps) et liens vers les réseaux sociaux
 - FAQ et **chatbot** pour répondre aux questions fréquentes
