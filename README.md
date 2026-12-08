@@ -201,7 +201,7 @@ Les tâches ont été réparties entre les trois membres de l'équipe sur **Jira
 **BELGHAZI Aya** — Développeuse Full Stack
 
 - LinkedIn : [linkedin.com/in/aya-belghazi](https://linkedin.com/in/aya-belghazi/)
-- E-mail : belghaziaya92@gmail.com
+- E-mail : ayabelghazi263@gmail.com
 
 Un accès au code source ou une démonstration en direct peut être organisé sur demande.
 
