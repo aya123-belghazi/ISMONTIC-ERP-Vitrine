@@ -171,6 +171,7 @@ Encadrante : Mme EL AKEL Bouchra.
 
 ### Ma contribution
  
+ 
 Les tâches ont été réparties entre les trois membres de l'équipe sur **Jira** (deux projets : *ISMONTIC Front-End* et *PFE Back-End*, organisés en sprints). Mes réalisations :
  
 **Front-end (React)**
@@ -181,11 +182,12 @@ Les tâches ont été réparties entre les trois membres de l'équipe sur **Jira
 - Mise en place de l'architecture des données *mock* pour développer l'interface avant l'API
  
 **Back-end (Laravel)**
+- Développement de l'**API REST des deux espaces d'administration** : **Directeur** et **Responsable des stagiaires** (gestion des comptes, emplois du temps, absences et justificatifs, attestations, statistiques)
 - Création des **seeders** (utilisateurs et profils, données pédagogiques, contenu CMS) pour disposer de données de test
 - Génération des squelettes des contrôleurs de l'API
  
 **Qualité et livraison**
-- Tests croisés de l'espace Formateur
+- Tests croisés de l'espace Administration
 - Préparation de la présentation et de la démonstration pour la soutenance
 
 ## Perspectives d'évolution
