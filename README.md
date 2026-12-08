@@ -175,7 +175,6 @@ Encadrante : Mme EL AKEL Bouchra.
 Les tâches ont été réparties entre les trois membres de l'équipe sur **Jira** (deux projets : *ISMONTIC Front-End* et *PFE Back-End*, organisés en sprints). Mes réalisations :
  
 **Front-end (React)**
-- Conception de l'architecture de navigation : sitemap global et diagramme de flux
 - Création de la charte graphique de l'ISMONTIC (logo, couleurs, typographie)
 - Développement des pages **Filières** et **Staff** de l'espace visiteur (grilles et cartes)
 - Développement des pages **Documents** et **E-learning** de l'espace stagiaire (listes et téléchargements)
